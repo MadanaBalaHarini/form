@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=S, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/128/2991/2991110.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 class="heading">Course Registration From</h1>
+    <form action="response.html" style="width: 420px">
+      <fieldset class="fieldset">
+        <legend><b>Personal Details</b></legend>
+        <table>
+          <tr>
+            <td><label for="FName">First Name*</label></td>
+            <td>
+              <input
+                name="FirstName"
+                type="text"
+                placeholder="Ex: Harini"
+                required
+              />
+              <p>Enter Your Name</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="surname">Surname</label></td>
+            <td>
+              <input name="Surname" type="text" placeholder="Ex: M" optional />
+              <p>Enter Your Surname</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="MobileNum">Mobile Number*</label>
+            </td>
+            <td>
+              <input
+                name="MobileNumber"
+                type="tel"
+                placeholder="Ex: 701-391-4337"
+                required
+              />
+              <p>Enter MobileNumber</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email*</label></td>
+            <td>
+              <input
+                name="Email"
+                type="email"
+                placeholder="Ex: harini@gmail.com"
+                required
+              />
+              <img src="check-mark.png" alt="correct" />
+
+              <img src="cross.png" alt="wrong" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Password">Password*</label></td>
+            <td>
+              <input
+                name="Password"
+                type="password"
+                placeholder="min 5 characters"
+                minlength="5"
+                required
+              />
+              <p>Enter password with atleast 1 UpperCase,1 SpecialSymbol</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="Password">Confirm Password*</label>
+            </td>
+            <td>
+              <input
+                name="Password"
+                type="password"
+                placeholder="min 5 characters"
+                minlength="5"
+                required
+              />
+              <p>ReEnter the same password</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB*</label></td>
+            <td><input name="Date" type="date" optional /></td>
+          </tr>
+          <tr>
+            <td><label for="gender">Gender*</label></td>
+            <td>
+              <input type="radio" name="gender" value="Male" id="male" />
+              <label for="male">Male</label>
+
+              <input type="radio" name="gender" value="Female" id="female" />
+              <label for="female">Female</label>
+
+              <input type="radio" name="gender" value="Custom" id="custom" />
+              <label for="custom">Custom</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label>Select Country</label></td>
+            <td>
+              <select>
+                <option>---Select Country---</option>
+                <option name="Country" value="INDIA">INDIA</option>
+                <option name="Country" value="USA">USA</option>
+                <option name="Country" value="UK">UK</option>
+                <option name="Country" value="CANADA">CANADA</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label>Upload Picture</label></td>
+            <td><input id="inputResize" type="file" optional /></td>
+          </tr>
+        </table>
+      </fieldset>
+      <fieldset class="fieldset">
+        <legend><b>Course Details</b></legend>
+        <table>
+          <tr>
+            <td>
+              <label for="SelectCourse">Select Course</label>
+              <select>
+                <option value="courses">--choose course--</option>
+                <option value="Python FullStack">Python FullStack</option>
+                <option value="Java FullStack">Java FullStack</option>
+                <option value="Data Science">Data Science</option>
+                <option value="MERN Stack">Web Development</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="delivery mode">Delivery Mode</label>
+              <input
+                type="radio"
+                name="mode"
+                value="Online"
+                id="online"
+              /><label for="online">Online</label>
+              <input
+                type="radio"
+                name="mode"
+                value="Offline"
+                id="offline"
+              /><label for="offline">Offline</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Comments">Comments</label></td>
+          </tr>
+          <tr>
+            <td>
+              <textarea
+                rows="5"
+                cols="46"
+                style="resize: none"
+                name="feedback"
+                id=""
+              ></textarea>
+            </td>
+          </tr>
+        </table>
+        <button type="reset" class="btn">Reset</button>
+        <button type="submit" class="btn">Submit</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
